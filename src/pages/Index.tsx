@@ -6,116 +6,114 @@ import { InterviewerInsights } from "@/components/report/InterviewerInsights";
 import { ResourcesSection } from "@/components/report/ResourcesSection";
 
 const candidateData = {
-  name: "Aditi Rauthan",
+  name: "Aman Mittal",
   recommendation: "Strong Hire",
-  overallScore: 167,
+  overallScore: 166,
   codingScore: 120,
-  dsaScore: 9,
+  dsaScore: 8,
   resumeUrl:
-    "https://nw-forms-backend-media-static.s3.ap-south-1.amazonaws.com/ccbp_prod/media/upload/resume/1762536310850_OnCampus4thyrResume-1_aa56c765-a285-4bbb-b7ac-9d1bd718682f.pdf",
+    "https://nw-forms-backend-media-static.s3.ap-south-1.amazonaws.com/ccbp_prod/media/upload/resume/1764085546719_aman_R_3f827f6d-4ef5-46bf-8bde-b56121da3248.pdf",
   topinReportUrl:
-    "https://config.topin.tech/candidate-statistics/9ed71c30-dc7b-4d83-903e-6494a9c9fb1f/623f4691-502c-45df-93eb-31205be1c938",
+    "https://config.topin.tech/candidate-statistics/bd5fe243-7983-4222-a1c2-86ad66e9c3fc/72c6ca2f-6837-498f-9001-be96681ef0d3",
 };
 
 const tr1Data = {
   type: "dsa" as const,
   title: "TR1 – DSA Interview",
-  subtitle: "Advanced Array & Subarray Problems | Optimal Thinking",
-  interviewer: "Megha Gupta",
-  duration: "1 Hour 16 Minutes",
+  subtitle: "Moderate DSA | Greedy + Prefix Logic + Hashing",
+  interviewer: "Komal",
+  duration: "1 Hour 21 Minutes",
   focusAreas: [
-    "Arrays",
-    "Prefix Sum",
-    "Hashing",
-    "Subarray Patterns",
-    "Edge-Case Handling",
+    "Greedy Algorithms",
+    "Two-Pointer Logic",
+    "Arrays & Hashing",
+    "Prefix/Suffix Techniques",
     "Optimization",
+    "Edge-Case Handling",
   ],
-  questions: [
-    "Longest Subarray of 1s After Deleting One Element",
-    "Count Prime Gap Balanced Subarrays",
-  ],
+  questions: ["Partition Labels", "Frequency of the Most Frequent Element"],
   insights: [
     {
-      title: "High-Level Problem Solving",
+      title: "Efficient Problem Solving",
       description:
-        "Aditi demonstrated strong reasoning skills and the ability to handle complex array + prefix sum-based problems confidently.",
+        "Aman solved both problems with clarity, demonstrating strong command over greedy logic and frequency-based optimization patterns.",
     },
     {
-      title: "Structured Optimization",
+      title: "Strong Optimization Awareness",
       description:
-        "Converted brute-force approaches into optimal solutions using hashing and prefix computation patterns.",
+        "Converted brute-force logic into optimal solutions using sorting + prefix sums + sliding window.",
     },
     {
-      title: "Strong Communication",
+      title: "Clear Communication",
       description:
-        "Explained thought process clearly, walking through each step and edge case with high clarity.",
+        "Explained algorithm choices and trade-offs in a structured and easy-to-follow manner.",
     },
   ],
   recordingTitle: "NxtWave Employability – DSA Interview",
-  recordingSubtitle: "Aditi Rauthan – Recording Session",
+  recordingSubtitle: "Aman Mittal – Recording Session",
   recordingUrl:
-    "https://drive.google.com/file/d/1_pkH-bFYwLr0t2ZCTmIF_HjhqQsecx-J/view?usp=sharing",
+    "https://drive.google.com/file/d/1joTbt4RSP4ag2saXk6UlretoeciJ-LTi/view?usp=sharing",
 };
 
 const tr2Data = {
   type: "technical" as const,
   title: "TR2 – Technical & System Interview",
-  subtitle: "Full Stack | Real Projects | Scalable Thinking",
-  interviewer: "Disha",
-  duration: "1 Hour",
+  subtitle: "Full Stack + System Reliability | Real-World Scenarios",
+  interviewer: "Archita Sundaray",
+  duration: "1 Hour 12 Minutes",
   focusAreas: [
-    "DSA (arrays, prefix sum, subarrays)",
-    "Semantic HTML & Responsive CSS",
-    "JavaScript + React (Hooks, Optimization, React Query)",
-    "Node + Express concepts",
-    "Database modeling (MongoDB)",
-    "System Behavior & Edge Cases",
-    "OOPS and CS fundamentals",
+    "DSA (arrays, prefix/suffix, hashing)",
+    "Semantic HTML + Accessibility",
+    "JavaScript Internals (closures, this, reconciliation)",
+    "React Hooks + Controlled/Uncontrolled Components",
+    "Backend (Node/Express, middleware, async)",
+    "API Design + Pagination",
+    "Resilience & Failover Strategies",
+    "Database Indexing + Pagination queries",
   ],
   questions: [
-    "Explain MongoDB data modeling for users, vendors, and bookings.",
-    "Handle failure case when payment succeeds but booking fails.",
-    "Solve: longest subarray with equal 0s and 1s (optimized).",
-    "Frontend performance optimization for large vendor lists.",
-    "Explain difference: abstract class vs interface + middleware use in Express.",
+    "Explain semantic HTML and its impact on accessibility + SEO.",
+    "Solve: Product of Array Except Self (optimized).",
+    "Design a paginated API for large product lists.",
+    "Design a resilient backend handling third-party payment failures.",
+    "Implement a stack using only queues and explain operations.",
   ],
   insights: [
     {
-      title: "Strong Full-Stack Knowledge",
+      title: "Strong Frontend & Backend Fundamentals",
       description:
-        "Aditi showed confidence in React, backend workflows, MongoDB schema design, and real-world API interactions.",
+        "Aman showcased excellent understanding of semantic HTML, React internals, Node.js middleware, and pagination design.",
     },
     {
-      title: "Practical Engineering Thinking",
+      title: "Reliable System Thinking",
       description:
-        "Handled edge cases like payment failure/bookings mismatch with maturity and understanding of reliability patterns.",
+        "Demonstrated mature reasoning around backend resilience, retry queues, fallbacks, and transaction-safe flows.",
     },
     {
-      title: "DSA Proficiency",
+      title: "Solid DSA Approach",
       description:
-        "Efficiently solved prefix-sum-heavy problems with clear explanations and time-space reasoning.",
+        "Explained optimized solutions clearly with correct time and space complexity.",
     },
   ],
   recordingTitle: "NxtWave Employability – Technical Interview Round 2",
-  recordingSubtitle: "Aditi Rauthan – Recording Session",
+  recordingSubtitle: "Aman Mittal – Recording Session",
   recordingUrl:
-    "https://drive.google.com/file/d/1Sxxu-ZEVM_oR1mh5_Mj5WV3WeH_Y5xsu/view?usp=sharing",
+    "https://drive.google.com/file/d/1btPSJpGV3_4qacWV99RIdWGLmON0Hw87/view?usp=sharing",
 };
 
 const strengths = [
-  "Excellent command over prefix-sum, hashing, and subarray techniques.",
-  "Strong frontend skills with React, hooks, performance optimization, and React Query.",
-  "Clear understanding of backend flows including payments, error handling, and middleware.",
-  "Good understanding of database design and relationships in MongoDB.",
-  "Communicates complex ideas clearly with structured reasoning.",
+  "Strong understanding of greedy & prefix-sum optimization patterns.",
+  "Excellent frontend fundamentals including semantic HTML, flexbox/grid, and accessibility.",
+  "Great command over JavaScript internals, closures, and React component behavior.",
+  "Clear ability to design scalable backend APIs with proper pagination and middleware flow.",
+  "Understands backend resilience strategies like retries, fallbacks, and safe failure handling.",
 ];
 
 const improvements = [
-  "Expand DSA depth into DP, sliding window, and graph patterns.",
-  "Improve backend scalability strategies with caching and distributed systems.",
-  "Enhance React performance patterns such as memoization and virtualization.",
-  "Gain more exposure to advanced system design concepts.",
+  "Improve depth in advanced DSA topics like DP and graph algorithms.",
+  "Strengthen low-level system design concepts such as caching and rate limiting.",
+  "Explore more production-ready React patterns like memoization and virtualization.",
+  "Work on more end-to-end backend projects to deepen architectural intuition.",
 ];
 
 const resources = [
@@ -174,9 +172,9 @@ const Index = () => {
 
           <InterviewerInsights
             hiringSignal="Strong Hire"
-            confidenceLevel="High (94%)"
+            confidenceLevel="High (93%)"
             industryReadiness="Production Ready"
-            summary="Aditi Rauthan displayed exceptional problem-solving skills, strong frontend and backend depth, and the ability to think through real-world system scenarios. Her clarity, domain understanding, and structured communication make her a highly capable full-stack engineer. Both interviewers confidently recommend her as a Strong Hire."
+            summary="Aman Mittal stands out as a well-rounded full-stack engineer with strong analytical skills and practical backend knowledge. His clarity, structured thinking, and excellent communication make him highly suitable for production engineering roles. Both interviewers strongly recommend him for full-stack positions."
           />
 
           <ResourcesSection resources={resources} />
